@@ -6,6 +6,7 @@
 * Created repository Profiler_project on Github.
 * Created design document with user stories and UI mockups and committed to GitHub.
 * Learnt git commands.
+
 ### Issues faced
 * Unsure of what APIs would be required to implement all features.
 * Tools to be used to create design document.
@@ -17,6 +18,7 @@
 * Added splash screen.
 * Designed logo for the app and updated.
 * Reading documentation for ListView, ImageButton and ActionBarActivity.
+
 ### Issues faced
 * Committing, pulling from and pushing to Github from Android Studio.
 * We found it much easier to do this from the Terminal.
