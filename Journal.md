@@ -22,3 +22,18 @@
 ### Issues faced
 * Committing, pulling from and pushing to Github from Android Studio.
 * We found it much easier to do this from the Terminal.
+
+# 10/1/2015
+## Week 3
+* Read documentation for Recycler view, FAB, Google maps API.
+* Added Recycler View, Card view, FAB.
+* Added activity for trigger selection - Location, Time, Battery.
+* Added Map activity for location.
+* Added time pickers for Time trigger activity.
+
+### Issues faced
+* Deprecated APIs
+* Sharing Google map's API key
+* Creating custom FAB
+
+
