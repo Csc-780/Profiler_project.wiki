@@ -32,8 +32,32 @@
 * Added time pickers for Time trigger activity.
 
 ### Issues faced
-* Deprecated APIs
-* Sharing Google map's API key
-* Creating custom FAB
+* Deprecated APIs.
+* Sharing Google map's API key.
+* Creating custom FAB.
+
+# 10/8/2015
+## Week 4
+* Changed the display of the main activity.
+* Changed look of FAB.
+* Read documentation for Animator, AnimatorSet, ViewTreeObserver, ObjectAnimator.
+* Added animation to FAB to expand into three more sub FABs.
+* Added animation for FAB collapse.
+* Read documentation for Toolbar.
+* Compared usage of Toolbar and Action bar.
+* Changed Action Bar to Toolbar.
+
+### Issues faced
+* Animator effects.
+* App Theme issues(SDK compatibility).
+* Expand and collapsing the FAB.
+
+### To-do Next Week
+* Integrating toolbar.
+* Animations for on touch FABs.
+* Integrating trigger Functionalities.
+
+
+
 
 
