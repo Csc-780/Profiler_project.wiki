@@ -44,8 +44,6 @@
 * Added animation to FAB to expand into three more sub FABs.
 * Added animation for FAB collapse.
 * Read documentation for Toolbar.
-* Compared usage of Toolbar and Action bar.
-* Changed Action Bar to Toolbar.
 
 ### Issues faced
 * Animator effects.
@@ -57,6 +55,20 @@
 * Animations for on touch FABs.
 * Integrating trigger Functionalities.
 
+# 10/15/2015
+## Week 5
+* Added draggable marker to display Location on click.
+* Added Snack bar to show current location.
+* Changed the appearance of time pickers.
+* Added seekBar to allow user to set the preferred battery remaining.
+
+### Issues faced
+* Sharing the google maps API key.
+* Changing ActionBar to toolbar.
+
+
+
+ 
 
 
 
