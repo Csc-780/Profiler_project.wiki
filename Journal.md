@@ -67,9 +67,16 @@
 * Changing ActionBar to toolbar.
 
 
+# 10/22/2015
+## Week 6
+* Added Dialog on button click to display preferences in grid view.
+* Changing state of images in grid view on click.
+* Changed the styling of Action bar.
 
+### Issues faced
+* Toolbar rendering problems.
+* Reverse geocoding in maps.
  
-
 
 
 
