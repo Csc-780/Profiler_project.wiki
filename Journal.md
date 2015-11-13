@@ -78,5 +78,32 @@
 * Reverse geocoding in maps.
  
 
+# 10/29/2015
+## Week 7
+* Tried to create database with content providers.
+* Added a screen to select type of location.
 
+### Issues faced
+* Database did not work. We realized that content provider is not needed as we weren't transferring data between applications.
 
+# 11/5/2015
+## Week 8
+* Changed the view of images in gridview.
+* Resetup database using SQLite Helper.
+* Added SearchBar for map.
+
+### Issues faced
+* Search bar didn't show up on activity bar.
+* Changed the map activity to extend AppCompatActivity instead of FragmentActivity.
+
+# 11/12/2015
+## Week 9
+* Added search functionality to map.
+* Search functionality takes input from searchbar and passes it as a query.
+* The query is passed using JSONParser to get location details.
+* Marker is placed at the location being searched for.
+
+### Issues faced
+* Conflicts between updates as we were working on same files.
+* Understanding how JSON Parsing works.
+* Linking the maps to save locations to Database.
