@@ -107,3 +107,14 @@
 * Conflicts between updates as we were working on same files.
 * Understanding how JSON Parsing works.
 * Linking the maps to save locations to Database.
+
+# 11/19/2015
+## Week 10
+* Added Profile for time trigger.
+* Default settings for time trigger will be activated upon selection of time from time pickers(similar to night mode in android apps)
+* Added functionality to activate settings/profile at selected battery percentage.(similar to power saver mode)
+
+### Issues faced
+* Working with Broadcast Receivers.
+* Type casting between output from time pickers to input for alarm Manager.
+* Working way around Alarm Manager to not drain excess battery.
